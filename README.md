@@ -2,7 +2,7 @@
 
 **ModelBench**, makine öğrenmesi ve derin öğrenme deneylerinizi tek bir modern panoda kaydetmenizi, metrik bazlı karşılaştırmanızı, filtrelemenizi ve JSON olarak dışa aktarmanızı sağlayan bir **ML Experiment Tracker** web uygulamasıdır.
 
-> 🔗 **Canlı Demo:** [Netlify Canlı Bağlantısı Buraya Eklenecek](https://modelbench-demo.netlify.app)
+> 🔗 **Canlı Demo:** [https://esra-modelbench.netlify.app](https://esra-modelbench.netlify.app)
 
 ---
 
@@ -40,7 +40,8 @@
 ├── netlify.toml
 ├── package.json
 ├── screenshots/
-│   └── .gitkeep
+│   ├── dashboard.png
+│   └── add-modal.png
 └── src/
     ├── Interfaces/
     │   └── Experiment.ts
@@ -88,10 +89,8 @@ npm run build
 
 ## 📸 Ekran Görüntüleri
 
-Uygulamaya ait ekran görüntülerini `screenshots/` klasörüne ekleyerek aşağıdaki bağlantıları güncelleyebilirsiniz:
-
-![ModelBench Ana Pano](./screenshots/dashboard.png)
-![Yeni Deney Ekleme Modalı](./screenshots/aadd-modal.png)
+![ModelBench Ana Pano](screenshots/dashboard.png)
+![Yeni Deney Ekleme Modalı](screenshots/add-modal.png)
 
 ---
 
