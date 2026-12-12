@@ -69,7 +69,7 @@ Projeyi yerel ortamınızda çalıştırmak için:
 
 ```bash
 # 1. Depoyu klonlayın
-git clone https://github.com/<kullanici-adiniz>/modelbench.git
+git clone https://github.com/esra03-1/modelbench.git
 cd modelbench
 
 # 2. Bağımlılıkları yükleyin
